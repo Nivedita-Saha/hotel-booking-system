@@ -1,0 +1,11 @@
+# Hotel Booking System — Python Dependencies
+# No third-party packages required.
+# All dependencies are part of the Python standard library.
+#
+# Python >= 3.10 is required (uses built-in type hints such as dict[str, list]).
+#
+# Standard library modules used:
+#   - tkinter    (GUI)
+#   - csv        (data persistence)
+#   - datetime   (date parsing and validation)
+#   - os         (path resolution)
